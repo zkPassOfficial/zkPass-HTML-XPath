@@ -1,7 +1,6 @@
 # @zkpass/html-xpath
 
 [![npm](https://img.shields.io/npm/v/@zkpass/html-xpath)](https://www.npmjs.com/package/@zkpass/html-xpath)
-[![CI](https://github.com/zkPassOfficial/zkPass-HTML-XPath/actions/workflows/ci.yml/badge.svg)](https://github.com/zkPassOfficial/zkPass-HTML-XPath/actions/workflows/ci.yml)
 [![license](https://img.shields.io/npm/l/@zkpass/html-xpath)](LICENSE)
 
 Source offsets of the element an XPath selects in an HTML document.
