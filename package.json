@@ -1,0 +1,74 @@
+{
+  "name": "@zkpass/html-xpath",
+  "version": "1.0.0",
+  "description": "Source offsets of the element an XPath selects in an HTML document; parse5-based, same result in Node, browsers and Cloudflare Workers",
+  "keywords": [
+    "zkpass",
+    "html",
+    "xpath",
+    "parse5",
+    "offsets",
+    "source-location",
+    "node",
+    "browser",
+    "cloudflare-workers"
+  ],
+  "homepage": "https://zkpass.org",
+  "bugs": {
+    "url": "https://github.com/zkPassOfficial/zkPass-HTML-XPath/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zkPassOfficial/zkPass-HTML-XPath.git"
+  },
+  "license": "Apache-2.0",
+  "author": "zkPass Tech Team (https://zkpass.org)",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "NOTICE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm run test:coverage",
+    "prepublishOnly": "npm run check && npm run build"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "0.9.12",
+    "parse5": "8.1.1",
+    "xpath": "0.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "@types/jsdom": "^21.1.7",
+    "@vitest/coverage-v8": "^3.2.4",
+    "eslint": "^9.39.0",
+    "eslint-config-prettier": "^10.1.8",
+    "jsdom": "^31.0.1",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.49.0",
+    "vitest": "^3.2.4"
+  }
+}
